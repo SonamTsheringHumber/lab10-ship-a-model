@@ -8,9 +8,9 @@ Estimates the chance that a Lakeshore Bike Share station runs out of bikes in th
 
 - Logistic regression on standardised inputs (C = 0.1), seed 0.
 - Chosen on validation **average_precision** (average precision), because about one station-hour in four runs empty and accuracy rewards a model that never warns.
-- Model file SHA-256: `a92c48add52d332d5db614cd14268bdb113f9a4c7e3cd50fda0d1982687bd0d2`
-- Code version: `unknown`
-- Libraries: python 3.13.18, numpy 2.5.3, pandas 3.0.5, scikit-learn 1.9.1, joblib 1.6.0, PyYAML 6.0.3, gradio 6.33.0
+- Model file SHA-256: `5523f2c1807d3f54a99dce90a5b6f019d883dc7834091b8f592758ab83976f01`
+- Code version: `cfc37293c207ba08c59d16b75774b7b52b098a0e`
+- Libraries: python 3.12.16, numpy 2.5.3, pandas 3.0.5, scikit-learn 1.9.1, joblib 1.6.0, PyYAML 6.0.3, gradio 6.33.0
 
 ## Data
 

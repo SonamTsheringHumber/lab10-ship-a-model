@@ -8,9 +8,9 @@ Estimates the chance that a Lakeshore Bike Share station runs out of bikes in th
 
 - Random forest (200 trees, max depth 8, min 5 rows per leaf), seed 0.
 - Chosen on validation **average_precision** (average precision), because about one station-hour in four runs empty and accuracy rewards a model that never warns.
-- Model file SHA-256: `0e71ca4c86d6c03c3ba2c6a453651727892e40ed995cb8d6a16c428cc907d91a`
-- Code version: `unknown`
-- Libraries: python 3.13.18, numpy 2.5.3, pandas 3.0.5, scikit-learn 1.9.1, joblib 1.6.0, PyYAML 6.0.3, gradio 6.33.0
+- Model file SHA-256: `fcc77aa412bbb0262418f0ea2d25068517e60ae0ad63f61dc7d9fa6c2815044e`
+- Code version: `cfc37293c207ba08c59d16b75774b7b52b098a0e`
+- Libraries: python 3.12.16, numpy 2.5.3, pandas 3.0.5, scikit-learn 1.9.1, joblib 1.6.0, PyYAML 6.0.3, gradio 6.33.0
 
 ## Data
 

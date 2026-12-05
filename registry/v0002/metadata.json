@@ -19,9 +19,9 @@
     "valid": 1200,
     "test": 1200
   },
-  "code_version": "unknown",
+  "code_version": "cfc37293c207ba08c59d16b75774b7b52b098a0e",
   "library_versions": {
-    "python": "3.13.18",
+    "python": "3.12.16",
     "numpy": "2.5.3",
     "pandas": "3.0.5",
     "scikit-learn": "1.9.1",
@@ -79,5 +79,5 @@
   },
   "version": "v0002",
   "model_file": "model.joblib",
-  "model_sha256": "a92c48add52d332d5db614cd14268bdb113f9a4c7e3cd50fda0d1982687bd0d2"
+  "model_sha256": "5523f2c1807d3f54a99dce90a5b6f019d883dc7834091b8f592758ab83976f01"
 }
