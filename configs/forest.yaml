@@ -1,0 +1,10 @@
+# Random forest settings.
+seed: 0
+model_type: forest
+forest_n_estimators: 200
+forest_max_depth: 8
+forest_min_samples_leaf: 5
+threshold: 0.35
+runs_dir: runs
+registry_dir: registry
+reports_dir: reports

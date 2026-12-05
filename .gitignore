@@ -1,0 +1,14 @@
+# secrets
+.env
+# run log (reports/ and registry/ ARE committed)
+runs/
+mlruns/
+# caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.gradio/
+.ipynb_checkpoints/
+.DS_Store

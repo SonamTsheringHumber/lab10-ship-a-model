@@ -1,0 +1,8 @@
+# Base settings. Override with STATIONWATCH_* env vars or --set name=value.
+seed: 0
+model_type: logreg
+logreg_c: 1.0
+threshold: 0.35
+runs_dir: runs
+registry_dir: registry
+reports_dir: reports
