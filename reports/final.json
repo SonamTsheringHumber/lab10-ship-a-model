@@ -1,0 +1,111 @@
+{
+  "chosen": "logreg C=0.1",
+  "chosen_on": "average_precision",
+  "chosen_settings": {
+    "model_type": "logreg",
+    "logreg_c": 0.1
+  },
+  "seed": 0,
+  "threshold": 0.35,
+  "data_fingerprint": "6e28c6912b45adad5135e08efe1519377bdf38d8db447b1f12512bdd1218627f",
+  "tie_break": "highest mean over seeds; candidates whose seed range overlaps the top range are tied; the simplest tied model is chosen",
+  "seed_repeats": [
+    {
+      "name": "logreg C=0.1",
+      "mean": 0.75675,
+      "min": 0.739821,
+      "max": 0.786868,
+      "values": [
+        0.743562,
+        0.739821,
+        0.786868
+      ],
+      "tied_with_top": true
+    },
+    {
+      "name": "logreg C=1",
+      "mean": 0.756309,
+      "min": 0.739181,
+      "max": 0.786419,
+      "values": [
+        0.743328,
+        0.739181,
+        0.786419
+      ],
+      "tied_with_top": true
+    },
+    {
+      "name": "logreg C=0.01",
+      "mean": 0.755829,
+      "min": 0.737694,
+      "max": 0.786311,
+      "values": [
+        0.743483,
+        0.737694,
+        0.786311
+      ],
+      "tied_with_top": true
+    },
+    {
+      "name": "forest n=200 depth=8 leaf=5",
+      "mean": 0.741232,
+      "min": 0.731982,
+      "max": 0.753768,
+      "values": [
+        0.731982,
+        0.737947,
+        0.753768
+      ],
+      "tied_with_top": true
+    }
+  ],
+  "baseline_valid": {
+    "average_precision": 0.251667,
+    "roc_auc": 0.5,
+    "recall": 0.0,
+    "precision": 0.0,
+    "f1": 0.0,
+    "accuracy": 0.748333,
+    "empty_stations": 302,
+    "missed_empty": 302,
+    "false_alarms": 0,
+    "caught_empty": 0
+  },
+  "valid": {
+    "average_precision": 0.743562,
+    "roc_auc": 0.898033,
+    "recall": 0.745033,
+    "precision": 0.618132,
+    "f1": 0.675676,
+    "accuracy": 0.82,
+    "empty_stations": 302,
+    "missed_empty": 77,
+    "false_alarms": 139,
+    "caught_empty": 225
+  },
+  "test_scored_once": true,
+  "test": {
+    "average_precision": 0.794474,
+    "roc_auc": 0.921459,
+    "recall": 0.807947,
+    "precision": 0.689266,
+    "f1": 0.743902,
+    "accuracy": 0.86,
+    "empty_stations": 302,
+    "missed_empty": 58,
+    "false_alarms": 110,
+    "caught_empty": 244
+  },
+  "baseline_test": {
+    "average_precision": 0.251667,
+    "roc_auc": 0.5,
+    "recall": 0.0,
+    "precision": 0.0,
+    "f1": 0.0,
+    "accuracy": 0.748333,
+    "empty_stations": 302,
+    "missed_empty": 302,
+    "false_alarms": 0,
+    "caught_empty": 0
+  }
+}

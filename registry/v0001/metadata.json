@@ -1,0 +1,61 @@
+{
+  "name": "forest n=200 depth=8 leaf=5",
+  "settings": {
+    "seed": 0,
+    "model_type": "forest",
+    "logreg_c": 1.0,
+    "forest_n_estimators": 200,
+    "forest_max_depth": 8,
+    "forest_min_samples_leaf": 5,
+    "threshold": 0.35,
+    "runs_dir": "runs",
+    "registry_dir": "registry",
+    "reports_dir": "reports"
+  },
+  "chosen_on": "average_precision",
+  "data_fingerprint": "6e28c6912b45adad5135e08efe1519377bdf38d8db447b1f12512bdd1218627f",
+  "split_sizes": {
+    "train": 3600,
+    "valid": 1200,
+    "test": 1200
+  },
+  "code_version": "unknown",
+  "library_versions": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "PyYAML": "6.0.3",
+    "gradio": "6.33.0"
+  },
+  "valid_metrics": {
+    "average_precision": 0.731982,
+    "roc_auc": 0.893785,
+    "recall": 0.761589,
+    "precision": 0.586735,
+    "f1": 0.662824,
+    "accuracy": 0.805,
+    "empty_stations": 302,
+    "missed_empty": 72,
+    "false_alarms": 162,
+    "caught_empty": 230
+  },
+  "baseline_valid_metrics": {
+    "average_precision": 0.251667,
+    "roc_auc": 0.5,
+    "recall": 0.0,
+    "precision": 0.0,
+    "f1": 0.0,
+    "accuracy": 0.748333,
+    "empty_stations": 302,
+    "missed_empty": 302,
+    "false_alarms": 0,
+    "caught_empty": 0
+  },
+  "test_metrics": null,
+  "baseline_test_metrics": null,
+  "version": "v0001",
+  "model_file": "model.joblib",
+  "model_sha256": "0e71ca4c86d6c03c3ba2c6a453651727892e40ed995cb8d6a16c428cc907d91a"
+}

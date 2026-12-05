@@ -1,0 +1,83 @@
+{
+  "name": "logreg C=0.1",
+  "settings": {
+    "seed": 0,
+    "model_type": "logreg",
+    "logreg_c": 0.1,
+    "forest_n_estimators": 200,
+    "forest_max_depth": 8,
+    "forest_min_samples_leaf": 5,
+    "threshold": 0.35,
+    "runs_dir": "runs",
+    "registry_dir": "registry",
+    "reports_dir": "reports"
+  },
+  "chosen_on": "average_precision",
+  "data_fingerprint": "6e28c6912b45adad5135e08efe1519377bdf38d8db447b1f12512bdd1218627f",
+  "split_sizes": {
+    "train": 3600,
+    "valid": 1200,
+    "test": 1200
+  },
+  "code_version": "unknown",
+  "library_versions": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "PyYAML": "6.0.3",
+    "gradio": "6.33.0"
+  },
+  "valid_metrics": {
+    "average_precision": 0.743562,
+    "roc_auc": 0.898033,
+    "recall": 0.745033,
+    "precision": 0.618132,
+    "f1": 0.675676,
+    "accuracy": 0.82,
+    "empty_stations": 302,
+    "missed_empty": 77,
+    "false_alarms": 139,
+    "caught_empty": 225
+  },
+  "baseline_valid_metrics": {
+    "average_precision": 0.251667,
+    "roc_auc": 0.5,
+    "recall": 0.0,
+    "precision": 0.0,
+    "f1": 0.0,
+    "accuracy": 0.748333,
+    "empty_stations": 302,
+    "missed_empty": 302,
+    "false_alarms": 0,
+    "caught_empty": 0
+  },
+  "test_metrics": {
+    "average_precision": 0.794474,
+    "roc_auc": 0.921459,
+    "recall": 0.807947,
+    "precision": 0.689266,
+    "f1": 0.743902,
+    "accuracy": 0.86,
+    "empty_stations": 302,
+    "missed_empty": 58,
+    "false_alarms": 110,
+    "caught_empty": 244
+  },
+  "baseline_test_metrics": {
+    "average_precision": 0.251667,
+    "roc_auc": 0.5,
+    "recall": 0.0,
+    "precision": 0.0,
+    "f1": 0.0,
+    "accuracy": 0.748333,
+    "empty_stations": 302,
+    "missed_empty": 302,
+    "false_alarms": 0,
+    "caught_empty": 0
+  },
+  "version": "v0002",
+  "model_file": "model.joblib",
+  "model_sha256": "a92c48add52d332d5db614cd14268bdb113f9a4c7e3cd50fda0d1982687bd0d2"
+}

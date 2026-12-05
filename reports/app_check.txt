@@ -1,0 +1,25 @@
+StationWatch app check
+======================
+Run from the repository root with:
+  MODEL_ROOT=registry  MODEL_VERSION=v0002  python -m stationwatch.serve
+
+1. Line the app prints when it starts
+-------------------------------------
+StationWatch serving model v0002 from registry on http://127.0.0.1:7860
+
+2. One prediction (weekday morning rush, event nearby, almost empty station)
+----------------------------------------------------------------------------
+Inputs:
+  hour=8  weekday=1  temp_c=18.0  rain_mm=0.0  capacity=23
+  bikes_now=2  event_nearby=1  minutes_since_restock=480
+Output:
+  Chance of running empty next hour: 96.7%  ->  WARNING: send a van
+
+3. Out-of-range input (hour=30, other inputs as above)
+------------------------------------------------------
+  Input problem: hour must be between 5 and 22; you gave 30.
+
+4. Start with MODEL_VERSION=v9999 (a version that does not exist)
+-----------------------------------------------------------------
+  Cannot start StationWatch: Model version 'v9999' does not exist in registry. Available versions: v0001, v0002.
+  (the app exits with code 1 and does not start)
